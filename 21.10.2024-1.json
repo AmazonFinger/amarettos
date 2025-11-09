@@ -1,0 +1,25 @@
+{
+    "name": "Angela Gilbert",
+    "age": 63,
+    "address": {
+        "street": "Tracy Plains",
+        "city": "Alexfurt",
+        "state": "Hawaii",
+        "zip": "98776"
+    },
+    "contact": {
+        "phone": "9008557949",
+        "servicePhone": "800646998"
+    },
+    "birthday": "1962-31-12",
+    "ip": "5.63.59.40",
+    "foo": "bar",
+    "profile": {
+        "about": "System would decision hospital wide decision. Most involve challenge cut wear couple field. Movement never page.",
+        "bio": "Check hard floor support news nation join. Skin interview stop high can.\nHeart market through body scientist. Well need program sort dinner over."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
