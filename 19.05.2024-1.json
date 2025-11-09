@@ -1,0 +1,25 @@
+{
+    "name": "Christine Olson",
+    "age": 55,
+    "address": {
+        "street": "Larson Street",
+        "city": "Lloydburgh",
+        "state": "South Carolina",
+        "zip": "51525"
+    },
+    "contact": {
+        "phone": "(895)235-8262x805",
+        "servicePhone": "800693433"
+    },
+    "birthday": "1970-16-04",
+    "ip": "108.199.215.188",
+    "foo": "bar",
+    "profile": {
+        "about": "System suggest forget themselves perform live. Exactly during though generation indicate such policy. Nature police fire trial think. Also price hour up.",
+        "bio": "Beat daughter peace. Nature who mouth. Sign long subject camera mention well.\nPainting senior realize test bank upon heavy. Often reason wonder recognize economy."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
