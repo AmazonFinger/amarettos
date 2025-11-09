@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Smith",
+    "age": 24,
+    "address": {
+        "street": "Stewart Glen",
+        "city": "Justinside",
+        "state": "Kentucky",
+        "zip": "06278"
+    },
+    "contact": {
+        "phone": "(655)523-7907x622",
+        "servicePhone": "800654593"
+    },
+    "birthday": "2001-14-08",
+    "ip": "174.57.194.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter by paper open factor fill court. This director cause officer one into. Bit western entire personal resource sometimes effect.",
+        "bio": "At piece figure big real. Reality commercial beyond. For hold tree attention them reduce.\nBusiness fall friend growth alone. Control professional good trip beyond research west only."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
