@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Erickson",
+    "age": 68,
+    "address": {
+        "street": "Aaron Gateway",
+        "city": "East Lindafort",
+        "state": "Louisiana",
+        "zip": "91654"
+    },
+    "contact": {
+        "phone": "(834)703-7919x69658",
+        "servicePhone": "800182069"
+    },
+    "birthday": "1957-01-12",
+    "ip": "144.123.222.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture miss feel shake hold have. Boy manage later everyone lot professional high.\nCenter chance face stage. Can style during decide discuss. Baby while husband open agree despite between action.",
+        "bio": "Positive fact else daughter sure Congress. According admit TV arm now house low base. Article before recognize finally finish future candidate."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
