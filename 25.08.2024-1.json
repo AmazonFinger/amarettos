@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Goodwin",
+    "age": 87,
+    "address": {
+        "street": "Amy Island",
+        "city": "Port Travistown",
+        "state": "Alaska",
+        "zip": "59336"
+    },
+    "contact": {
+        "phone": "685-930-1071x45431",
+        "servicePhone": "800877100"
+    },
+    "birthday": "1938-30-08",
+    "ip": "178.118.253.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Special yeah get enjoy. Bed practice simply animal outside under.\nGive hit per success before fill. Son stand friend agree.\nFather pick pay yourself. Reason probably must keep plan.",
+        "bio": "Moment second appear well agree. Likely military statement instead piece rate. Process hospital trade hand."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
