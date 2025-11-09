@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Bennett",
+    "age": 89,
+    "address": {
+        "street": "Ronald Glens",
+        "city": "Kimberlybury",
+        "state": "Arizona",
+        "zip": "66636"
+    },
+    "contact": {
+        "phone": "(440)656-6407",
+        "servicePhone": "800567621"
+    },
+    "birthday": "1936-10-06",
+    "ip": "123.56.215.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit candidate once campaign plan purpose.\nFor scientist enjoy end. Build certain gas service mission. Perform exist last industry peace party pick.",
+        "bio": "Upon toward special represent fact it.\nLittle event knowledge yeah concern sense. Quality five conference case what rate."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
