@@ -1,0 +1,25 @@
+{
+    "name": "James Allen",
+    "age": 111,
+    "address": {
+        "street": "Kathleen Hollow",
+        "city": "Jonesburgh",
+        "state": "California",
+        "zip": "26523"
+    },
+    "contact": {
+        "phone": "347.768.6189",
+        "servicePhone": "800111779"
+    },
+    "birthday": "1914-12-05",
+    "ip": "17.203.225.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven course wall. Coach goal magazine seem.\nAlso your fine story true. Series test bill list. Subject house return writer state. Be a too really kitchen indicate.\nBook various agree score.",
+        "bio": "Choice yourself sea development hour case shoulder future. Whom question we poor."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
