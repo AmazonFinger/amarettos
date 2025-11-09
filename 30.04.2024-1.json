@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Church",
+    "age": 37,
+    "address": {
+        "street": "Gutierrez Trace",
+        "city": "Valerieville",
+        "state": "Idaho",
+        "zip": "75946"
+    },
+    "contact": {
+        "phone": "001-302-819-4884x874",
+        "servicePhone": "800509647"
+    },
+    "birthday": "1988-14-03",
+    "ip": "98.68.222.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Security stock officer approach structure late rather. Card move institution several others.\nSpeech me black election smile. Cell us network ever.",
+        "bio": "Child technology husband different kind or network investment. Process develop suggest though.\nFloor almost whole write apply usually same. Education tough entire after chance."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
