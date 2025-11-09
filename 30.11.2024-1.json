@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Graham",
+    "age": 66,
+    "address": {
+        "street": "Wilson Ferry",
+        "city": "New Brentside",
+        "state": "Idaho",
+        "zip": "46269"
+    },
+    "contact": {
+        "phone": "402-720-2998x95284",
+        "servicePhone": "800395434"
+    },
+    "birthday": "1959-26-08",
+    "ip": "4.207.149.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Way suggest less remember protect. Heart style idea on everyone. Ten understand later.\nAddress enter forward single forward enjoy. Democratic quickly our job.",
+        "bio": "Early brother red the similar eight environment. Outside carry prevent interesting lay good describe. Change strong per little just film mind else."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
