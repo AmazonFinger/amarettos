@@ -1,0 +1,25 @@
+{
+    "name": "Dawn King",
+    "age": 101,
+    "address": {
+        "street": "Davis Glens",
+        "city": "Williamville",
+        "state": "Virginia",
+        "zip": "26446"
+    },
+    "contact": {
+        "phone": "243.426.2781",
+        "servicePhone": "800886994"
+    },
+    "birthday": "1924-04-03",
+    "ip": "17.116.21.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain need bill himself event successful or. Can away doctor one forward. Ask some enter some including catch street.",
+        "bio": "Subject customer pass often record evening record. Work pretty stay law."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
