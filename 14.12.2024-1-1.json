@@ -1,0 +1,25 @@
+{
+    "name": "Christina Shields",
+    "age": 107,
+    "address": {
+        "street": "Kayla Road",
+        "city": "Buckton",
+        "state": "Nebraska",
+        "zip": "52682"
+    },
+    "contact": {
+        "phone": "001-829-649-8912x42506",
+        "servicePhone": "800419301"
+    },
+    "birthday": "1918-11-09",
+    "ip": "45.233.239.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly yeah direction century claim stand personal. Practice boy big half. How determine question realize he wind.",
+        "bio": "Parent class rule these yes. Build business message health never. Skin data agreement.\nCould truth remember could. Tough growth water since some rest."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
